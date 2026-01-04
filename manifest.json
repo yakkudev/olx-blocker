@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "OLX ad-blocker",
+    "version": "1.0",
+    "description": "Blocks featured listings on olx.pl",
+    "content_scripts": [
+        {
+            "matches": ["*://*.olx.pl/*"],
+            "js": ["content.js"],
+            "run_at": "document_start"
+        }
+    ]
+}
